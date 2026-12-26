@@ -1,2 +1,4 @@
-# xyner-jalalpur-jattan-mockup
-Design concept website for Xyner Jalalpur Jattan by CodeCrafters Hub
+# Xyner Jalalpur Jattan — design concept
+
+Design concept by CodeCrafters Hub — not the official website of Xyner Jalalpur Jattan.
+Live: https://xyner-jalalpur-jattan-mockup.netlify.app
